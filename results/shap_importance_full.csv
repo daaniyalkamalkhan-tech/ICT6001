@@ -1,0 +1,27 @@
+feature,mean_abs_shap,plain_name,shortcut_feature
+uses_https,3.4194036,Uses HTTPS,True
+has_www,2.9325354,Starts with www.,True
+num_special_chars,2.2684774,Special characters,True
+num_hyphens,0.9897997,Hyphens in website name,False
+num_dots,0.97793555,Dots in website name,False
+tld_risk,0.71179104,Risky ending (TLD),False
+url_length,0.4213432,URL length,True
+path_length,0.25561517,Path length,True
+num_digits,0.233918,Digits in website name,False
+domain_length,0.22526114,Main name length,False
+host_entropy,0.16508625,Random-looking name,False
+tld_length,0.14657243,Ending length,False
+host_length,0.09925746,Website name length,False
+max_consonant_run,0.097647354,Long consonant runs,False
+on_hosting_platform,0.090417825,Free site-builder host,False
+digit_ratio,0.086331576,Share of digits,False
+subdomain_length,0.07675478,Subdomain length,False
+brand_misuse,0.07256309,Brand name misused,False
+longest_label,0.05214601,Longest name part,False
+security_words,0.024874914,Login or verify words,False
+num_path_segments,0.015792867,Path segments,True
+num_subdomains,0.013650641,Number of subdomains,False
+has_port,0.0,Unusual port,False
+is_ip,0.0,Number address (IP),False
+is_punycode,0.0,Look-alike characters,False
+query_length,0.0,Query length,True

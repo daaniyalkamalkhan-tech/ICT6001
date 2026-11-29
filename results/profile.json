@@ -1,0 +1,23 @@
+{
+  "rows": 235795,
+  "phishing": 100945,
+  "legitimate": 134850,
+  "by_class": {
+    "phishing": {
+      "share_https": 0.4874,
+      "share_www": 0.4135,
+      "share_with_path": 0.272,
+      "share_with_query": 0.0602,
+      "share_on_hosting_platform": 0.2664,
+      "median_url_length": 34.0
+    },
+    "legitimate": {
+      "share_https": 1.0,
+      "share_www": 1.0,
+      "share_with_path": 0.0,
+      "share_with_query": 0.0,
+      "share_on_hosting_platform": 0.0008,
+      "median_url_length": 27.0
+    }
+  }
+}

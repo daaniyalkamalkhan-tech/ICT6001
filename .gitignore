@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+.pytest_cache/
+.streamlit/secrets.toml
+.DS_Store
+
+# raw data is downloaded, not committed (see README)
+data/raw/PhiUSIIL_Phishing_URL_Dataset.csv
+data/raw/tranco_top1m.csv
+data/processed/phiusiil_split.csv.gz
+

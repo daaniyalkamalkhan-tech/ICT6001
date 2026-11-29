@@ -1,0 +1,80 @@
+decision_tree_host: {'max_depth': 16, 'min_samples_leaf': 5} cv AP=0.8743  (157s)
+random_forest_host: {'max_depth': 16, 'min_samples_leaf': 5} cv AP=0.9072  (208s)
+xgboost_host: {'max_depth': 4, 'min_child_weight': 1} cv AP=0.9095  (238s)
+xgboost_full: {'max_depth': 4, 'min_child_weight': 5} cv AP=0.9992  (277s)
+{
+  "cleaning": {
+    "rows_in": 235795,
+    "after_exact_dedup": 235370,
+    "label_conflicts_removed": 2,
+    "after_normalised_dedup": 233501,
+    "registered_domains": 197707,
+    "phishing": 98652,
+    "legitimate": 134849
+  },
+  "splits": {
+    "train": {
+      "rows": 163450,
+      "phishing": 69056,
+      "domains": 138015
+    },
+    "val": {
+      "rows": 35025,
+      "phishing": 14797,
+      "domains": 29901
+    },
+    "test": {
+      "rows": 35026,
+      "phishing": 14799,
+      "domains": 29791
+    }
+  },
+  "domain_overlap_between_splits": {
+    "train&val": 0,
+    "train&test": 0,
+    "val&test": 0
+  },
+  "external": {
+    "openphish_unique_urls": 9660,
+    "openphish_after_normalised_dedup": 9314,
+    "openphish_shortened": 20,
+    "openphish_removed_known_domain": 302,
+    "openphish_eligible": 8992,
+    "openphish_after_domain_cap": 7679,
+    "openphish_sampled": 2000,
+    "tranco_sampled": 2001,
+    "login_pages": 214
+  },
+  "models": {
+    "decision_tree_host": {
+      "params": {
+        "max_depth": 16,
+        "min_samples_leaf": 5
+      },
+      "cv_average_precision": 0.8743
+    },
+    "random_forest_host": {
+      "params": {
+        "max_depth": 16,
+        "min_samples_leaf": 5
+      },
+      "cv_average_precision": 0.9072
+    },
+    "xgboost_host": {
+      "params": {
+        "max_depth": 4,
+        "min_child_weight": 1
+      },
+      "cv_average_precision": 0.9095
+    },
+    "xgboost_full": {
+      "params": {
+        "max_depth": 4,
+        "min_child_weight": 5
+      },
+      "cv_average_precision": 0.9992
+    }
+  },
+  "app_model": "models/phishx_xgb.joblib (xgboost, host features)",
+  "seconds": 277.2
+}

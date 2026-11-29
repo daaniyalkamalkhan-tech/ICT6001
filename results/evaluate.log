@@ -1,0 +1,225 @@
+decision_tree_host {"in_dataset": {"n": 35026, "phishing": 14799, "recall": 0.653, "precision": 0.928, "f1": 0.766, "fpr": 0.037, "brier": 0.125, "auc": 0.853}, "external": {"n": 4001, "phishing": 2000, "recall": 0.915, "precision": 0.858, "f1": 0.886, "fpr": 0.151, "brier": 0.097, "auc": 0.931}} login FPR=0.290
+random_forest_host {"in_dataset": {"n": 35026, "phishing": 14799, "recall": 0.655, "precision": 0.941, "f1": 0.772, "fpr": 0.03, "brier": 0.113, "auc": 0.902}, "external": {"n": 4001, "phishing": 2000, "recall": 0.922, "precision": 0.856, "f1": 0.888, "fpr": 0.155, "brier": 0.094, "auc": 0.953}} login FPR=0.332
+xgboost_host {"in_dataset": {"n": 35026, "phishing": 14799, "recall": 0.647, "precision": 0.955, "f1": 0.771, "fpr": 0.023, "brier": 0.114, "auc": 0.9}, "external": {"n": 4001, "phishing": 2000, "recall": 0.916, "precision": 0.884, "f1": 0.9, "fpr": 0.12, "brier": 0.094, "auc": 0.953}} login FPR=0.327
+xgboost_full {"in_dataset": {"n": 35026, "phishing": 14799, "recall": 0.996, "precision": 0.999, "f1": 0.997, "fpr": 0.0, "brier": 0.002, "auc": 0.999}, "external": {"n": 4001, "phishing": 2000, "recall": 1.0, "precision": 0.5, "f1": 0.667, "fpr": 1.0, "brier": 0.5, "auc": 0.499}} login FPR=0.752
+{
+  "detection": {
+    "decision_tree_host": {
+      "in_dataset": {
+        "n": 35026,
+        "phishing": 14799,
+        "recall": 0.6527,
+        "precision": 0.9277,
+        "f1": 0.7663,
+        "fpr": 0.0372,
+        "brier": 0.1251,
+        "auc": 0.8534
+      },
+      "external": {
+        "n": 4001,
+        "phishing": 2000,
+        "recall": 0.915,
+        "precision": 0.8583,
+        "f1": 0.8858,
+        "fpr": 0.1509,
+        "brier": 0.0975,
+        "auc": 0.9312
+      }
+    },
+    "random_forest_host": {
+      "in_dataset": {
+        "n": 35026,
+        "phishing": 14799,
+        "recall": 0.655,
+        "precision": 0.9408,
+        "f1": 0.7723,
+        "fpr": 0.0302,
+        "brier": 0.1128,
+        "auc": 0.9022
+      },
+      "external": {
+        "n": 4001,
+        "phishing": 2000,
+        "recall": 0.922,
+        "precision": 0.8557,
+        "f1": 0.8876,
+        "fpr": 0.1554,
+        "brier": 0.0944,
+        "auc": 0.9532
+      }
+    },
+    "xgboost_host": {
+      "in_dataset": {
+        "n": 35026,
+        "phishing": 14799,
+        "recall": 0.6469,
+        "precision": 0.9545,
+        "f1": 0.7712,
+        "fpr": 0.0225,
+        "brier": 0.1144,
+        "auc": 0.9001
+      },
+      "external": {
+        "n": 4001,
+        "phishing": 2000,
+        "recall": 0.9165,
+        "precision": 0.8842,
+        "f1": 0.9001,
+        "fpr": 0.1199,
+        "brier": 0.0938,
+        "auc": 0.9532
+      }
+    },
+    "xgboost_full": {
+      "in_dataset": {
+        "n": 35026,
+        "phishing": 14799,
+        "recall": 0.9955,
+        "precision": 0.9993,
+        "f1": 0.9974,
+        "fpr": 0.0005,
+        "brier": 0.002,
+        "auc": 0.999
+      },
+      "external": {
+        "n": 4001,
+        "phishing": 2000,
+        "recall": 1.0,
+        "precision": 0.4999,
+        "f1": 0.6666,
+        "fpr": 1.0,
+        "brier": 0.5001,
+        "auc": 0.4995
+      }
+    }
+  },
+  "login_pages": {
+    "decision_tree_host": {
+      "fpr": 0.2897,
+      "false_alarms": 62,
+      "n": 214
+    },
+    "random_forest_host": {
+      "fpr": 0.3318,
+      "false_alarms": 71,
+      "n": 214
+    },
+    "xgboost_host": {
+      "fpr": 0.3271,
+      "false_alarms": 70,
+      "n": 214
+    },
+    "xgboost_full": {
+      "fpr": 0.7523,
+      "false_alarms": 161,
+      "n": 214
+    },
+    "false_alarm_urls": [
+      "https://accounts.google.com/signin",
+      "https://login.microsoftonline.com/common/oauth2/v2.0/authorize",
+      "https://login.live.com/login.srf",
+      "https://outlook.office.com/mail/",
+      "https://portal.office.com/",
+      "https://appleid.apple.com/sign-in",
+      "https://x.com/i/flow/login",
+      "https://id.atlassian.com/login",
+      "https://app.box.com/login",
+      "https://account.docusign.com/",
+      "https://auth.services.adobe.com/",
+      "https://login.yahoo.com/",
+      "https://mail.yahoo.com/",
+      "https://web.whatsapp.com/",
+      "https://accounts.spotify.com/login",
+      "https://store.steampowered.com/login/",
+      "https://login.salesforce.com/",
+      "https://app.hubspot.com/login",
+      "https://login.xero.com/",
+      "https://quickbooks.intuit.com/au/sign-in-offer/",
+      "https://accounts.intuit.com/",
+      "https://secure.myob.com/",
+      "https://app.asana.com/-/login",
+      "https://my.1password.com/signin",
+      "https://vault.bitwarden.com/",
+      "https://signin.aws.amazon.com/signin",
+      "https://portal.azure.com/",
+      "https://console.cloud.google.com/",
+      "https://dash.cloudflare.com/login",
+      "https://app.shopify.com/",
+      "https://accounts.shopify.com/lookup",
+      "https://login.mailchimp.com/",
+      "https://login.godaddy.com/",
+      "https://my.vultr.com/",
+      "https://cloud.digitalocean.com/login",
+      "https://www.netbank.commbank.com.au/netbank/Logon/Logon.aspx",
+      "https://banking.westpac.com.au/wbc/banking/handler",
+      "https://login.anz.com/internetbanking",
+      "https://ibanking.stgeorge.com.au/ibank/loginPage.action",
+      "https://online.macquarie.com.au/personal/",
+      "https://internetbanking.suncorpbank.com.au/",
+      "https://banking.bendigobank.com.au/",
+      "https://portal.australiansuper.com/",
+      "https://signon.telstra.com.au/",
+      "https://auth.auspost.com.au/",
+      "https://account.booking.com/sign-in",
+      "https://auth.uber.com/",
+      "https://login.seek.com/",
+      "https://au.indeed.com/",
+      "https://app.deputy.com/",
+      "https://secure.employmenthero.com/login",
+      "https://login.squareup.com/",
+      "https://dashboard.stripe.com/login",
+      "https://portal.afterpay.com/",
+      "https://www.zip.co/au",
+      "https://canvas.instructure.com/login",
+      "https://login.microsoftonline.com/",
+      "https://outlook.live.com/owa/",
+      "https://mail.google.com/",
+      "https://drive.google.com/",
+      "https://docs.google.com/",
+      "https://calendar.google.com/",
+      "https://meet.google.com/",
+      "https://teams.microsoft.com/",
+      "https://onedrive.live.com/",
+      "https://admin.microsoft.com/",
+      "https://my.account.sony.com/",
+      "https://account.microsoft.com/",
+      "https://accounts.snapchat.com/accounts/login",
+      "https://www2.commsec.com.au/secure/login"
+    ],
+    "false_alarm_top_feature": {
+      "num_subdomains": 66,
+      "host_length": 1,
+      "brand_misuse": 1,
+      "security_words": 1,
+      "tld_risk": 1
+    }
+  },
+  "fairness": {
+    "fpr_by_tld_group": {
+      ".au": 0.0026,
+      ".com": 0.0125,
+      "other": 0.0342
+    },
+    "n_by_tld_group": {
+      ".com": 10292,
+      "other": 9544,
+      ".au": 391
+    },
+    "max_gap_points": 3.16
+  },
+  "verdict_bands_external": {
+    "no_warning": 0.3702,
+    "unsure": 0.13,
+    "likely_phishing": 0.4999
+  },
+  "verdict_bands_login": {
+    "no_warning": 0.6402,
+    "unsure": 0.0607,
+    "likely_phishing": 0.2991
+  },
+  "external_fpr_by_tranco_band": {
+    "1-1000": 0.1484,
+    "10001-100000": 0.1229,
+    "1001-10000": 0.0885
+  },
+  "exte

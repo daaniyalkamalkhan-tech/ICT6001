@@ -1,0 +1,20 @@
+feature,mean_abs_shap,plain_name
+tld_risk,1.1202207,Risky ending (TLD)
+on_hosting_platform,0.47090006,Free site-builder host
+num_digits,0.43305215,Digits in website name
+host_length,0.34040704,Website name length
+num_subdomains,0.3346964,Number of subdomains
+num_dots,0.28640485,Dots in website name
+num_hyphens,0.17116766,Hyphens in website name
+subdomain_length,0.13896014,Subdomain length
+max_consonant_run,0.115381114,Long consonant runs
+digit_ratio,0.1143813,Share of digits
+domain_length,0.11070121,Main name length
+host_entropy,0.080416545,Random-looking name
+tld_length,0.06681979,Ending length
+security_words,0.0429589,Login or verify words
+brand_misuse,0.033895172,Brand name misused
+longest_label,0.03272768,Longest name part
+is_punycode,0.0017232172,Look-alike characters
+has_port,0.0,Unusual port
+is_ip,0.0,Number address (IP)
